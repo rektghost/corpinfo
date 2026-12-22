@@ -1,4 +1,4 @@
-# CorpsConnect — NYSC Opportunities Portal
+# Corpinfo — NYSC Opportunities Portal
 
 A frontend prototype for a Nigerian NYSC corps-member opportunity hub. Built with Next.js App Router, React, TypeScript and Tailwind CSS.
 
