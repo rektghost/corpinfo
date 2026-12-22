@@ -37,3 +37,4 @@ This is a frontend-only demo. Content and saved items are stored in the browser'
 
 The sample organisations, listings, deadlines and URLs are fictional demo data. Replace them with verified information before launch.
 # corpinfo
+# corpinfo
